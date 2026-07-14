@@ -1,0 +1,14 @@
+torch>=2.1
+transformers>=4.44
+accelerate>=0.30
+bitsandbytes>=0.43
+openai>=1.40
+tenacity>=8.2
+tqdm>=4.66
+tensorboard>=2.14
+huggingface_hub>=0.24
+
+# Optional (only needed to self-host the frozen generation / judge model as an
+# OpenAI-compatible server on your own GPU; the trainer itself only needs the
+# `openai` client above):
+#   vllm>=0.5

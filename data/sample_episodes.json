@@ -1,0 +1,141 @@
+[
+  {
+    "conversation": {
+      "session_1": [
+        {"speaker": "User", "text": "Hi there, how are you today?", "saliency": false},
+        {"speaker": "User", "text": "My name is Sarah and I live in Seattle.", "saliency": true},
+        {"speaker": "User", "text": "I have a peanut allergy, so I always check ingredients.", "saliency": true}
+      ],
+      "session_1_date_time": "2026-03-08 13:05:00",
+      "session_2": [
+        {"speaker": "User", "text": "I love spicy Thai food, especially green curry.", "saliency": true},
+        {"speaker": "User", "text": "By the way, thanks for the help earlier.", "saliency": false}
+      ],
+      "session_2_date_time": "2026-03-10 18:30:00"
+    },
+    "qa": {
+      "question": "Can you recommend a dinner dish I would enjoy?",
+      "answer": "A peanut-free Thai green curry, since Sarah loves spicy Thai food but must avoid peanuts.",
+      "category": 6
+    },
+    "user_memory": {},
+    "immediate_conversation": [
+      {"speaker": "User", "text": "I'm figuring out what to cook tonight."}
+    ]
+  },
+  {
+    "conversation": {
+      "session_1": [
+        {"speaker": "User", "text": "I just adopted a golden retriever named Max.", "saliency": true},
+        {"speaker": "User", "text": "What's the weather like generally?", "saliency": false}
+      ],
+      "session_1_date_time": "2026-02-01 09:00:00",
+      "session_2": [
+        {"speaker": "User", "text": "Max is still a puppy, about 4 months old.", "saliency": true},
+        {"speaker": "User", "text": "I prefer short, concise answers please.", "saliency": true}
+      ],
+      "session_2_date_time": "2026-02-03 11:15:00"
+    },
+    "qa": {
+      "question": "Any tips for me this weekend?",
+      "answer": "Focus on puppy training and socialization for Max, your 4-month-old golden retriever.",
+      "category": 6
+    },
+    "user_memory": {},
+    "immediate_conversation": [
+      {"speaker": "User", "text": "Planning my weekend."}
+    ]
+  },
+  {
+    "conversation": {
+      "session_1": [
+        {"speaker": "User", "text": "I'm training for a marathon in October.", "saliency": true},
+        {"speaker": "User", "text": "I usually run early in the morning before work.", "saliency": true}
+      ],
+      "session_1_date_time": "2026-05-12 07:45:00",
+      "session_2": [
+        {"speaker": "User", "text": "I am a software engineer who mostly uses Python.", "saliency": true},
+        {"speaker": "User", "text": "Cool, tell me more.", "saliency": false}
+      ],
+      "session_2_date_time": "2026-05-14 20:00:00"
+    },
+    "qa": {
+      "question": "What should my next fitness goal be?",
+      "answer": "Keep building endurance for your October marathon with consistent early-morning runs.",
+      "category": 6
+    },
+    "user_memory": {},
+    "immediate_conversation": [
+      {"speaker": "User", "text": "Thinking about my fitness plans."}
+    ]
+  },
+  {
+    "conversation": {
+      "session_1": [
+        {"speaker": "User", "text": "I own a 2020 Honda Civic.", "saliency": true},
+        {"speaker": "User", "text": "It has about 40,000 miles on it now.", "saliency": true}
+      ],
+      "session_1_date_time": "2026-01-20 15:30:00",
+      "session_2": [
+        {"speaker": "User", "text": "I prefer aisle seats when I fly.", "saliency": true},
+        {"speaker": "User", "text": "What is the capital of France?", "saliency": false}
+      ],
+      "session_2_date_time": "2026-01-25 10:10:00"
+    },
+    "qa": {
+      "question": "When booking my next flight, what seat should I pick?",
+      "answer": "An aisle seat, matching your stated preference.",
+      "category": 6
+    },
+    "user_memory": {},
+    "immediate_conversation": [
+      {"speaker": "User", "text": "Booking travel soon."}
+    ]
+  },
+  {
+    "conversation": {
+      "session_1": [
+        {"speaker": "User", "text": "I am vegetarian and don't eat any meat.", "saliency": true},
+        {"speaker": "User", "text": "I really enjoy Italian cuisine.", "saliency": true}
+      ],
+      "session_1_date_time": "2026-04-02 12:00:00",
+      "session_2": [
+        {"speaker": "User", "text": "My daughter starts college in September.", "saliency": true},
+        {"speaker": "User", "text": "Anyway, just checking in.", "saliency": false}
+      ],
+      "session_2_date_time": "2026-04-05 19:45:00"
+    },
+    "qa": {
+      "question": "Recommend a restaurant for a family celebration.",
+      "answer": "A vegetarian-friendly Italian restaurant, suitable for celebrating your daughter starting college.",
+      "category": 6
+    },
+    "user_memory": {},
+    "immediate_conversation": [
+      {"speaker": "User", "text": "We want to celebrate something as a family."}
+    ]
+  },
+  {
+    "conversation": {
+      "session_1": [
+        {"speaker": "User", "text": "I play the violin and have for ten years.", "saliency": true},
+        {"speaker": "User", "text": "I also dabble in pottery on weekends.", "saliency": true}
+      ],
+      "session_1_date_time": "2026-06-11 16:20:00",
+      "session_2": [
+        {"speaker": "User", "text": "I live in a small apartment downtown.", "saliency": true},
+        {"speaker": "User", "text": "Okay, got it, thanks.", "saliency": false}
+      ],
+      "session_2_date_time": "2026-06-13 14:05:00"
+    },
+    "qa": {
+      "question": "Suggest a hobby-related gift I might like.",
+      "answer": "Violin accessories or pottery tools, matching your long-time violin playing and weekend pottery.",
+      "category": 6
+    },
+    "user_memory": {},
+    "immediate_conversation": [
+      {"speaker": "User", "text": "Someone wants to buy me a gift."}
+    ]
+  }
+]
