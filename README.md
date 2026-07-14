@@ -169,15 +169,16 @@ If you use SaliMory in your research, please cite our paper:
 https://arxiv.org/abs/2606.04120
 
 ```bibtex
-@misc{salimory2026,
-  title         = {SaliMory: Memory-Augmented Personalized Chatbot Training},
-  author        = {Meta Platforms, Inc.},
+@misc{zhang2026salimory,
+  title         = {SaliMory: Orchestrating Cognitive Memory for Conversational Agents},
+  author        = {Zhang, Kai and Zhang, Xinyuan and Jiang, Hongda and Kuo, Shiun-Zu and Yun, Hyokun and Ahmed, Ejaz and Oraby, Shereen and Li, Ziyun and Sharma, Sanat and Lee, Ann and Aly, Ahmed A. and Kumar, Anuj and Hamid, Raffay and Dong, Xin Luna},
   year          = {2026},
   eprint        = {2606.04120},
   archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  doi           = {10.48550/arXiv.2606.04120},
   url           = {https://arxiv.org/abs/2606.04120}
 }
-```
 
 ## License
 
